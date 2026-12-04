@@ -13,6 +13,12 @@ Android SDK.
 - The selected theme changes the app chrome, not website content
 - Chrome-like user agent, DOM storage, third-party cookies, and media playback
 
+## Download
+
+Grab the latest APK from the
+[releases page](https://github.com/amtsh-dev/Blankser-Android/releases/latest)
+or from the website: <https://amtsh-dev.github.io/BlankSer/#download>.
+
 ## Build
 
 Push to `main` or run the **Build Android APK** workflow manually. The APK is
