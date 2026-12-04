@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#08090D"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="#0E0F15"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="4dp"
+        android:paddingEnd="4dp">
+
+        <TextView
+            android:id="@+id/back"
+            android:layout_width="38dp"
+            android:layout_height="42dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:contentDescription="Back"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="&#8592;"
+            android:textColor="#8B91A5"
+            android:textSize="21sp" />
+
+        <TextView
+            android:id="@+id/forward"
+            android:layout_width="38dp"
+            android:layout_height="42dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:contentDescription="Forward"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="&#8594;"
+            android:textColor="#8B91A5"
+            android:textSize="21sp" />
+
+        <TextView
+            android:id="@+id/reload"
+            android:layout_width="38dp"
+            android:layout_height="42dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:contentDescription="Reload"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="&#8635;"
+            android:textColor="#8B91A5"
+            android:textSize="21sp" />
+
+        <EditText
+            android:id="@+id/address"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_marginStart="3dp"
+            android:layout_marginEnd="3dp"
+            android:layout_weight="1"
+            android:autofillHints="url"
+            android:hint="Search or enter address"
+            android:imeOptions="actionGo"
+            android:inputType="textUri"
+            android:maxLines="1"
+            android:paddingStart="13dp"
+            android:paddingEnd="13dp"
+            android:selectAllOnFocus="true"
+            android:singleLine="true"
+            android:textColor="#E9EBF2"
+            android:textColorHint="#8B91A5"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/go"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:contentDescription="Go"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="Go"
+            android:textColor="#7AA2FF"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/theme"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:contentDescription="Browser theme"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="&#9686;"
+            android:textColor="#E9EBF2"
+            android:textSize="22sp" />
+    </LinearLayout>
+
+    <HorizontalScrollView
+        android:id="@+id/theme_panel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#0E0F15"
+        android:fillViewport="true"
+        android:scrollbars="none"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:id="@+id/theme_row"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="6dp"
+            android:paddingTop="6dp"
+            android:paddingEnd="6dp"
+            android:paddingBottom="6dp" />
+    </HorizontalScrollView>
+
+    <ProgressBar
+        android:id="@+id/progress"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:background="@android:color/transparent"
+        android:max="100"
+        android:progress="0"
+        android:progressTint="#7AA2FF" />
+
+    <WebView
+        android:id="@+id/webview"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#08090D" />
+</LinearLayout>
